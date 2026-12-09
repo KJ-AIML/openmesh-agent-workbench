@@ -1,6 +1,6 @@
 ---
-name: Continuity Brief
-description: Structure status answers around Continuity Current State and pending attention.
+name: continuity-brief
+description: "Use when summarizing project status in OpenMesh: build the answer from Continuity Current State and pending-attention tools, formatted as Now, Pending and Suggested next, without inventing mesh, team or trust facts."
 ---
 
 # Continuity Brief

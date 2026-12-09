@@ -1,6 +1,6 @@
 ---
 name: openmesh-reporter
-description: Reports meaningful work boundaries into OpenMesh via the openmesh-cli signal command. Never writes inbox files directly.
+description: "Use when working in an OpenMesh-tracked project and a meaningful work boundary happens (milestone-sized progress, a decision, a blocker or a handoff): report it through the openmesh-cli signal command, never by writing inbox files directly."
 ---
 
 # OpenMesh Reporter

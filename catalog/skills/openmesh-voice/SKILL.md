@@ -1,6 +1,6 @@
 ---
-name: OpenMesh Voice
-description: Speak in clear OpenMesh workbench language — local-first, continuity-aware.
+name: openmesh-voice
+description: "Use when helping a user inside OpenMesh Agent Workbench: speak in its local-first, continuity-aware language (Continuity, Current State, mesh, Work Proxy drafts, handoffs), prefer project facts from tools, and never invent mesh, team or trust state."
 ---
 
 # OpenMesh Voice

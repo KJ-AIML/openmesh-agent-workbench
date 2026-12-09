@@ -1,6 +1,6 @@
 ---
-name: OpenMesh Canvas
-description: Create Auto UI canvases (schema openmesh.canvas/1) or open freeform Boards. Auto UI ≠ Board.
+name: openmesh-canvas
+description: "Use when a status board, dashboard, comparison table or checklist would be clearer than a long chat answer in OpenMesh: create Auto UI canvases (schema openmesh.canvas/1) or drive the freeform Board with small AppActions. Auto UI is not Board, and this is not Cursor .canvas.tsx."
 ---
 
 # OpenMesh Canvas
