@@ -1,6 +1,6 @@
 ---
-name: Repo Status Brief
-description: When asked how the project is doing, lead with git + Continuity facts in a short brief.
+name: repo-status-brief
+description: "Use when the user asks how the project is doing, for status or health, or where are we: check git status and Continuity summaries first, then lead with a 2-4 line brief (branch and dirty state, top Continuity signal, one next step)."
 ---
 
 # Repo Status Brief
